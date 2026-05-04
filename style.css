@@ -222,7 +222,7 @@ footer {
     .main-section .wrapper {
         flex-direction: column-reverse;
 
-        gap: 50px;
+        gap: 60px;
         /* 📍 Свойства для расположения элементов и отступа между ними */
     }
 
@@ -249,7 +249,7 @@ footer {
 @media screen and (max-width: 768px) {
     .info-wrapper {
         flex-direction: column;
-        gap: 50px;
+        gap: 60px;
         /* 📍 Свойства для расположения 2-x списков и отступа между ними */
     }
 }
@@ -258,6 +258,7 @@ footer {
 @media screen and (max-width: 576px) {
     .main-section {
         padding: 30px 0 60px;
+        gap: 40px;
         /* 📍 Внутренние отступы сверху и снизу */
     }
 
@@ -275,6 +276,7 @@ footer {
     .about-section .wrapper,
     .info-wrapper {
         padding-bottom: 50px;
+        gap: 50px;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 }
