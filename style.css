@@ -8,13 +8,14 @@
     width: 100%;
     margin: 0px auto;
     max-width: 1180px; /* ⚠️ ОБРАТИ ВНИМАНИЕ - максимальная ширина увеличилась на размер отступов, чтобы ширина контента оставалась корректной */
-
+    padding: 0 20px;
     /* 📍 Свойство для внутрених отступов */
 }
 
 body {
     font-family: "Inter", sans-serif; 
     color: #303030;
+    min-width: 375px;
     /* 📍 Минимальная ширина */ 
 }
 
@@ -143,6 +144,8 @@ select:hover,
 
 form {
     margin-bottom: 40px;
+    display: flex;
+    gap: 10px;
     /* 📍 Свойства для расположения элементов (инпута и кнопки) и отступа между ними */
 }
 
@@ -210,35 +213,43 @@ footer {
 /* Стили для адаптива под планшеты */
 @media screen and (max-width: 1200px) {
     .main-section {
-        min-width: 768px;
-        /*padding: 100px 20px 60px;*/
+        min-height: 850px;
+
+        padding-bottom: 100px;
         /* 📍 Свойства для установки минимальной высоты секции по размеру контента и нижнего внутреннего отступа */
     }
 
     .main-section .wrapper {
         flex-direction: column-reverse;
-        padding: 0;
+
         gap: 60px;
         /* 📍 Свойства для расположения элементов и отступа между ними */
     }
 
     .main-image {
         align-self: center;
+        max-width: 100%;
+        height: auto;
         /* 📍 Максимальная ширина для главного изображения в % */
     }
 
     .text-wrapper {
         align-self: flex-start;
+        max-width: 560px;
+        width: 100%;
         /* 📍 Максимальная ширина для блока с текстом */
     }
 
     .about-section {
+        padding: 60px 0;
     /* 📍 Внутренний отступ сверху и снизу */
     }
 }
 
 @media screen and (max-width: 768px) {
     .info-wrapper {
+        flex-direction: column;
+        gap: 60px;
         /* 📍 Свойства для расположения 2-x списков и отступа между ними */
     }
 }
@@ -246,19 +257,24 @@ footer {
 /* Стили для адаптива под мобильные устройства */
 @media screen and (max-width: 576px) {
     .main-section {
+        padding: 60px 0;
         /* 📍 Внутренние отступы сверху и снизу */
     }
 
     .main-section .wrapper {
+        padding: 40px 0;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 
     .main-title {
+        font-weight: 700;
+        font-size: 48px;
         /* 📍 Размер шрифта */
     }
 
     .about-section .wrapper,
     .info-wrapper {
+        padding-bottom: 50px;
         /* 📍 Отступ между изображением и блоком с текстом */
     }
 }
